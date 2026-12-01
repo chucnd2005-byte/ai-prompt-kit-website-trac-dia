@@ -1,0 +1,16 @@
+# Secrets & local files — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+
+# Local AI settings (per-user)
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
